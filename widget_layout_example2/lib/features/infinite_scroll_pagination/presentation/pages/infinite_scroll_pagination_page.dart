@@ -229,24 +229,26 @@ class _InfiniteScrollPaginationPageState
                                 ) {
                                   return _FeedCard(item: item, index: index);
                                 },
-                            firstPageErrorIndicatorBuilder: (BuildContext context) {
-                              return _PagingMessageCard(
-                                title: 'Initial Load Failed',
-                                description:
-                                    'Check the query or refresh the list to retry the first page.',
-                                actionLabel: 'Retry',
-                                onPressed: _pagingController.fetchNextPage,
-                              );
-                            },
-                            newPageErrorIndicatorBuilder: (BuildContext context) {
-                              return _PagingMessageCard(
-                                title: 'A Later Page Failed',
-                                description:
-                                    'The controller kept the already-loaded items. Retry to continue paging.',
-                                actionLabel: 'Retry Page',
-                                onPressed: _pagingController.fetchNextPage,
-                              );
-                            },
+                            firstPageErrorIndicatorBuilder:
+                                (BuildContext context, Object error) {
+                                  return _PagingMessageCard(
+                                    title: 'Initial Load Failed',
+                                    description:
+                                        'Check the query or refresh the list to retry the first page.',
+                                    actionLabel: 'Retry',
+                                    onPressed: _pagingController.fetchNextPage,
+                                  );
+                                },
+                            newPageErrorIndicatorBuilder:
+                                (BuildContext context, Object error) {
+                                  return _PagingMessageCard(
+                                    title: 'A Later Page Failed',
+                                    description:
+                                        'The controller kept the already-loaded items. Retry to continue paging.',
+                                    actionLabel: 'Retry Page',
+                                    onPressed: _pagingController.fetchNextPage,
+                                  );
+                                },
                             noItemsFoundIndicatorBuilder: (BuildContext context) {
                               return _PagingMessageCard(
                                 title: 'No Matching Demos',
