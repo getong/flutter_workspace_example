@@ -956,10 +956,7 @@ class AppRouter extends RootStackRouter {
       page: FlutterLinkPreviewerRoute.page,
       path: AppRoute.flutterLinkPreviewer.path,
     ),
-    AutoRoute(
-      page: CupertinoUiRoute.page,
-      path: AppRoute.cupertinoUi.path,
-    ),
+    AutoRoute(page: CupertinoUiRoute.page, path: AppRoute.cupertinoUi.path),
     AutoRoute(page: PageViewRoute.page, path: AppRoute.pageView.path),
     AutoRoute(page: TabBarViewRoute.page, path: AppRoute.tabBarView.path),
     AutoRoute(

@@ -205,13 +205,17 @@ class _CupertinoUiPageState extends State<CupertinoUiPage> {
               child: CupertinoMenuAnchor(
                 menuChildren: _buildBasicItems(),
                 builder:
-                    (BuildContext context, MenuController controller, Widget? child) {
-                  return FilledButton.icon(
-                    onPressed: controller.open,
-                    icon: const Icon(Icons.arrow_drop_down_circle_outlined),
-                    label: const Text('Open basic menu'),
-                  );
-                },
+                    (
+                      BuildContext context,
+                      MenuController controller,
+                      Widget? child,
+                    ) {
+                      return FilledButton.icon(
+                        onPressed: controller.open,
+                        icon: const Icon(Icons.arrow_drop_down_circle_outlined),
+                        label: const Text('Open basic menu'),
+                      );
+                    },
               ),
             ),
             const SizedBox(height: 16),
@@ -225,13 +229,17 @@ class _CupertinoUiPageState extends State<CupertinoUiPage> {
               child: CupertinoMenuAnchor(
                 menuChildren: _buildSelectableItems(),
                 builder:
-                    (BuildContext context, MenuController controller, Widget? child) {
-                  return OutlinedButton.icon(
-                    onPressed: controller.open,
-                    icon: const Icon(Icons.palette_outlined),
-                    label: const Text('Choose theme'),
-                  );
-                },
+                    (
+                      BuildContext context,
+                      MenuController controller,
+                      Widget? child,
+                    ) {
+                      return OutlinedButton.icon(
+                        onPressed: controller.open,
+                        icon: const Icon(Icons.palette_outlined),
+                        label: const Text('Choose theme'),
+                      );
+                    },
               ),
             ),
             const SizedBox(height: 16),
@@ -246,13 +254,17 @@ class _CupertinoUiPageState extends State<CupertinoUiPage> {
               child: CupertinoMenuAnchor(
                 menuChildren: _buildRichItems(context),
                 builder:
-                    (BuildContext context, MenuController controller, Widget? child) {
-                  return IconButton.filledTonal(
-                    onPressed: controller.open,
-                    icon: const Icon(Icons.more_horiz),
-                    tooltip: 'Open advanced pull-down menu',
-                  );
-                },
+                    (
+                      BuildContext context,
+                      MenuController controller,
+                      Widget? child,
+                    ) {
+                      return IconButton.filledTonal(
+                        onPressed: controller.open,
+                        icon: const Icon(Icons.more_horiz),
+                        tooltip: 'Open advanced pull-down menu',
+                      );
+                    },
               ),
             ),
             const SizedBox(height: 16),
@@ -267,19 +279,23 @@ class _CupertinoUiPageState extends State<CupertinoUiPage> {
                 controller: _imperativeMenuController,
                 menuChildren: _buildImperativeItems(),
                 builder:
-                    (BuildContext context, MenuController controller, Widget? child) {
-                  return TextButton.icon(
-                    onPressed: () {
-                      if (controller.isOpen) {
-                        controller.close();
-                      } else {
-                        controller.open();
-                      }
+                    (
+                      BuildContext context,
+                      MenuController controller,
+                      Widget? child,
+                    ) {
+                      return TextButton.icon(
+                        onPressed: () {
+                          if (controller.isOpen) {
+                            controller.close();
+                          } else {
+                            controller.open();
+                          }
+                        },
+                        icon: const Icon(Icons.touch_app_outlined),
+                        label: const Text('Open context menu'),
+                      );
                     },
-                    icon: const Icon(Icons.touch_app_outlined),
-                    label: const Text('Open context menu'),
-                  );
-                },
               ),
             ),
             const SizedBox(height: 16),
@@ -334,7 +350,9 @@ class _SelectableMenuItem extends StatelessWidget {
       leading: Icon(leading),
       trailing: Icon(
         CupertinoIcons.checkmark,
-        color: selected ? CupertinoColors.activeBlue : CupertinoColors.transparent,
+        color: selected
+            ? CupertinoColors.activeBlue
+            : CupertinoColors.transparent,
       ),
       child: Text(label),
     );
