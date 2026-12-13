@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:widget_layout_example2/features/wasm_ffi/data/services/wasm_ffi_demo_runtime.dart';
 import 'package:widget_layout_example2/features/wasm_ffi/data/datasources/wasm_library_wrapper.dart';

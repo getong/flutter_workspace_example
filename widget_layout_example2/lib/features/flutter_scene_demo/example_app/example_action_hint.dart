@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A compact scene-operation hint shared by interactive examples.
 class ExampleActionHint extends StatelessWidget {

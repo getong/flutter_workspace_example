@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
 import 'package:widget_layout_example2/features/custom_multi_child_layout/domain/entities/custom_multi_child_layout_example.dart';
 import 'package:widget_layout_example2/features/custom_multi_child_layout/presentation/widgets/custom_multi_child_layout_showcase.dart';

@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:auto_route/auto_route.dart';
 import 'package:chat_bubbles/chat_bubbles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_chat_core/flutter_chat_core.dart';
 import 'package:flutter_chat_ui/flutter_chat_ui.dart';
@@ -483,32 +483,9 @@ class _FlutterChatUiPageState extends State<FlutterChatUiPage> {
   Widget build(BuildContext context) {
     final ThemeData theme = Theme.of(context);
     final ColorScheme colorScheme = theme.colorScheme;
-    final TextTheme textTheme = theme.textTheme;
-    // flutter_chat_core >= 2.9.1 builds its `fromThemeData` factories against
-    // `package:material_ui`'s ThemeData, which is a different type from the
-    // SDK's `package:flutter/material.dart` ThemeData used by this app. Build
-    // ChatTheme directly from the ColorScheme/TextTheme instead of going
-    // through those factories.
-    final ChatTheme chatTheme = ChatTheme(
-      colors: ChatColors(
-        primary: colorScheme.primary,
-        onPrimary: colorScheme.onPrimary,
-        surface: colorScheme.surface,
-        onSurface: colorScheme.onSurface,
-        surfaceContainer: colorScheme.surfaceContainer,
-        surfaceContainerLow: colorScheme.surfaceContainerLow,
-        surfaceContainerHigh: colorScheme.surfaceContainerHigh,
-      ),
-      typography: ChatTypography(
-        bodyLarge: textTheme.bodyLarge!,
-        bodyMedium: textTheme.bodyMedium!,
-        bodySmall: textTheme.bodySmall!,
-        labelLarge: textTheme.labelLarge!,
-        labelMedium: textTheme.labelMedium!,
-        labelSmall: textTheme.labelSmall!,
-      ),
-      shape: const BorderRadius.all(Radius.circular(18)),
-    );
+    final ChatTheme chatTheme = ChatTheme.fromThemeData(
+      theme,
+    ).copyWith(shape: const BorderRadius.all(Radius.circular(18)));
 
     return StreamBuilder<List<FlutterChatSessionSummary>>(
       stream: _chatDatabase.watchSessions(),

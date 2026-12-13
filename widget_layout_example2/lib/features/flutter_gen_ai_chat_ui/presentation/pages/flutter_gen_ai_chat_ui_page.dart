@@ -1,10 +1,12 @@
 import 'dart:async';
 
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_gen_ai_chat_ui/flutter_gen_ai_chat_ui.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
+import 'package:widget_layout_example2/core/support/legacy_ui_compatibility.dart'
+    as legacy;
 import 'package:widget_layout_example2/features/flutter_gen_ai_chat_ui/data/datasources/flutter_gen_ai_chat_ui_database.dart';
 
 @RoutePage(name: RouteName.flutterGenAiChatUi)
@@ -344,7 +346,7 @@ Try asking about `drift`, `loading`, or `markdown`.
                             textController: _inputController,
                             focusNode: _inputFocusNode,
                             sendOnEnter: false,
-                            decoration: InputDecoration(
+                            decoration: legacy.InputDecoration(
                               hintText:
                                   'Ask about drift, loading, markdown...  Ctrl+Enter to send',
                               hintStyle: TextStyle(
@@ -354,7 +356,7 @@ Try asking about `drift`, `loading`, or `markdown`.
                               fillColor: isDark
                                   ? const Color(0xFF23242B)
                                   : colorScheme.surfaceContainerLow,
-                              border: OutlineInputBorder(
+                              border: legacy.OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(20),
                                 borderSide: BorderSide.none,
                               ),

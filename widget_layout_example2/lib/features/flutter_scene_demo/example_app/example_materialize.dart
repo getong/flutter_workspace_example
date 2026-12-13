@@ -36,7 +36,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart' show compute;
-import 'package:flutter/material.dart' hide Material;
+import 'package:material_ui/material_ui.dart' hide Material;
 import 'package:flutter_scene/scene.dart';
 import 'package:vector_math/vector_math.dart' as vm;
 

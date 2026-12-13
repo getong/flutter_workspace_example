@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
 import 'package:widget_layout_example2/features/flutter_image_compress/data/repositories/flutter_image_compress_repository.dart';
 import 'package:widget_layout_example2/features/flutter_image_compress/data/services/flutter_image_compress_service.dart';

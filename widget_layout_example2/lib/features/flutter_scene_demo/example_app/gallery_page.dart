@@ -5,7 +5,7 @@
 // backends (Rapier, box3d), the SoLoud audio backend, or the multiplayer
 // stack are omitted.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_scene/scene.dart'
     show
         AntiAliasingMode,

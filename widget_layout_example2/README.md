@@ -2,6 +2,30 @@
 
 A new Flutter project.
 
+## Flutter 官方 UI 库
+
+项目使用 Flutter 官方拆分后的 `material_ui` 和 `cupertino_ui`：
+
+```dart
+import 'package:material_ui/material_ui.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+```
+
+基础组件、渲染、服务等继续从 `package:flutter/widgets.dart`、
+`package:flutter/rendering.dart`、`package:flutter/services.dart` 等导入。
+应用的主题、路由页面和测试统一使用独立 UI 包；Fluent 提供的本地化代理
+已包含独立包的 Material / Cupertino 本地化。
+
+`flash`、`animated_toggle_switch`、`dash_chat_3` 和 `flutter_gen_ai_chat_ui`
+目前仍使用 SDK 内的旧 Material 类型。`lib/core/support/legacy_ui_compatibility.dart`
+集中提供官方 Material / Cupertino 兼容桥，以及这些依赖需要的旧主题和输入框类型；
+`MaterialApp.router.builder` 在 Navigator 外安装兼容层。普通页面应继续使用新包，
+只有向旧依赖传参时才通过 `legacy` 前缀使用兼容类型。
+旧聊天输入框还需要自己的 Material 祖先，使用 `LegacyMaterialSurface`
+包裹该组件，避免新 Material 容器的查找边界阻断旧组件的祖先查找。
+
+官方兼容桥是临时迁移 API。上述依赖完成迁移后，应移除对应适配和兼容层。
+
 ## Toggle controls
 
 `toggle_switch` is retired from this project. Use the existing

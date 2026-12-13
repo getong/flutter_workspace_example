@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_ai_ui_kit/flutter_ai_ui_kit.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
 import 'package:widget_layout_example2/features/flutter_ai_ui_kit/data/repositories/flutter_ai_ui_kit_repository_impl.dart';

@@ -2,8 +2,10 @@ import 'dart:math' as math;
 
 import 'package:animated_toggle_switch/animated_toggle_switch.dart';
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
+import 'package:widget_layout_example2/core/support/legacy_ui_compatibility.dart'
+    as legacy;
 
 enum _WorkspaceTheme { focus, balanced }
 
@@ -444,9 +446,9 @@ class _AnimatedToggleSwitchPageState extends State<AnimatedToggleSwitchPage> {
               title: 'ThemeData.toggleStyle + styleList + RTL',
               description:
                   'The package also reads ToggleStyle from ThemeData. This example adds a local theme extension, overrides per-value styles with styleList, and flips the control with TextDirection.rtl.',
-              child: Theme(
-                data: theme.copyWith(
-                  extensions: <ThemeExtension<dynamic>>[
+              child: legacy.Theme(
+                data: legacy.Theme.of(context).copyWith(
+                  extensions: <legacy.ThemeExtension<dynamic>>[
                     const ToggleStyle(
                       backgroundColor: Color(0xFFF3F6FB),
                       borderColor: Colors.transparent,

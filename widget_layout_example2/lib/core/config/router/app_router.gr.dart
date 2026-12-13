@@ -2218,7 +2218,7 @@ class FlexColorSchemeRoute extends PageRouteInfo<void> {
   static PageInfo page = PageInfo(
     name,
     builder: (data) {
-      return WrappedRoute(child: const FlexColorSchemePage());
+      return const FlexColorSchemePage();
     },
   );
 }
@@ -2234,7 +2234,7 @@ class FlexSeedSchemeRoute extends PageRouteInfo<void> {
   static PageInfo page = PageInfo(
     name,
     builder: (data) {
-      return WrappedRoute(child: const FlexSeedSchemePage());
+      return const FlexSeedSchemePage();
     },
   );
 }

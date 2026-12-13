@@ -3,7 +3,7 @@ import 'dart:convert';
 
 import 'package:auto_route/auto_route.dart';
 import 'package:chopper/chopper.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:http/http.dart' as http;
 import 'package:logging/logging.dart' as logging;
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';

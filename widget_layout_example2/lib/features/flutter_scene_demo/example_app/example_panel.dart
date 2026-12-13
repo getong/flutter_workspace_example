@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A collapsible dark control card shared by the example overlays: a fixed
 /// header row (icon, title, expand chevron) above a body that scrolls within

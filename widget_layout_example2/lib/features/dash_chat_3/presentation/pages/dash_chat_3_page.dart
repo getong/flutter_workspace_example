@@ -2,8 +2,10 @@ import 'dart:async';
 
 import 'package:auto_route/auto_route.dart';
 import 'package:dash_chat_3/dash_chat_3.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
+import 'package:widget_layout_example2/core/support/legacy_ui_compatibility.dart'
+    as legacy;
 
 @RoutePage(name: RouteName.dashChat3)
 class DashChat3Page extends StatefulWidget {
@@ -166,59 +168,61 @@ class _DashChat3PageState extends State<DashChat3Page> {
             Expanded(
               child: Card(
                 clipBehavior: Clip.antiAlias,
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(12, 12, 12, 8),
-                  child: DashChat3(
-                    currentUser: _currentUser,
-                    onSend: _handleSend,
-                    messages: _messages,
-                    typingUsers: _typingUsers,
-                    quickReplyOptions: QuickReplyOptions(
-                      onTapQuickReply: _handleQuickReply,
-                      quickReplyPadding: const EdgeInsets.symmetric(
-                        horizontal: 14,
-                        vertical: 8,
-                      ),
-                      quickReplyStyle: BoxDecoration(
-                        color: colorScheme.primaryContainer,
-                        borderRadius: BorderRadius.circular(999),
-                      ),
-                      quickReplyTextStyle: TextStyle(
-                        color: colorScheme.onPrimaryContainer,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                    inputOptions: InputOptions(
-                      textController: _inputController,
-                      alwaysShowSend: true,
-                      inputToolbarMargin: EdgeInsets.zero,
-                      inputToolbarPadding: const EdgeInsets.fromLTRB(
-                        8,
-                        8,
-                        8,
-                        12,
-                      ),
-                      inputDecoration: const InputDecoration(
-                        hintText: 'Send a message about this demo',
-                        border: OutlineInputBorder(
-                          borderRadius: BorderRadius.all(Radius.circular(18)),
+                child: legacy.LegacyMaterialSurface(
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 12, 12, 8),
+                    child: DashChat3(
+                      currentUser: _currentUser,
+                      onSend: _handleSend,
+                      messages: _messages,
+                      typingUsers: _typingUsers,
+                      quickReplyOptions: QuickReplyOptions(
+                        onTapQuickReply: _handleQuickReply,
+                        quickReplyPadding: const EdgeInsets.symmetric(
+                          horizontal: 14,
+                          vertical: 8,
+                        ),
+                        quickReplyStyle: BoxDecoration(
+                          color: colorScheme.primaryContainer,
+                          borderRadius: BorderRadius.circular(999),
+                        ),
+                        quickReplyTextStyle: TextStyle(
+                          color: colorScheme.onPrimaryContainer,
+                          fontWeight: FontWeight.w600,
                         ),
                       ),
-                    ),
-                    messageListOptions: const MessageListOptions(
-                      showDateSeparator: true,
-                      separatorFrequency: SeparatorFrequency.hours,
-                    ),
-                    messageOptions: MessageOptions(
-                      showTime: true,
-                      showOtherUsersName: true,
-                      currentUserContainerColor: colorScheme.primary,
-                      currentUserTextColor: colorScheme.onPrimary,
-                      containerColor: colorScheme.surfaceContainerHighest,
-                      textColor: colorScheme.onSurface,
-                      borderRadius: 18,
-                      marginDifferentAuthor: const EdgeInsets.only(top: 16),
-                      marginSameAuthor: const EdgeInsets.only(top: 6),
+                      inputOptions: InputOptions(
+                        textController: _inputController,
+                        alwaysShowSend: true,
+                        inputToolbarMargin: EdgeInsets.zero,
+                        inputToolbarPadding: const EdgeInsets.fromLTRB(
+                          8,
+                          8,
+                          8,
+                          12,
+                        ),
+                        inputDecoration: const legacy.InputDecoration(
+                          hintText: 'Send a message about this demo',
+                          border: legacy.OutlineInputBorder(
+                            borderRadius: BorderRadius.all(Radius.circular(18)),
+                          ),
+                        ),
+                      ),
+                      messageListOptions: const MessageListOptions(
+                        showDateSeparator: true,
+                        separatorFrequency: SeparatorFrequency.hours,
+                      ),
+                      messageOptions: MessageOptions(
+                        showTime: true,
+                        showOtherUsersName: true,
+                        currentUserContainerColor: colorScheme.primary,
+                        currentUserTextColor: colorScheme.onPrimary,
+                        containerColor: colorScheme.surfaceContainerHighest,
+                        textColor: colorScheme.onSurface,
+                        borderRadius: 18,
+                        marginDifferentAuthor: const EdgeInsets.only(top: 16),
+                        marginSameAuthor: const EdgeInsets.only(top: 6),
+                      ),
                     ),
                   ),
                 ),

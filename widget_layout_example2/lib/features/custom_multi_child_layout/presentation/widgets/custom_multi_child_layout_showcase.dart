@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widget_layout_example2/features/custom_multi_child_layout/domain/entities/custom_multi_child_layout_example.dart';
 
 class CustomMultiChildLayoutShowcase extends StatelessWidget {

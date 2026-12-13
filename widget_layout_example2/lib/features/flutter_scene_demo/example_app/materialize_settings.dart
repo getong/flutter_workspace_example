@@ -3,7 +3,7 @@
 // that edits it, and the playback bar. The scene/effect logic lives in
 // example_materialize.dart.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:vector_math/vector_math.dart' as vm;
 
 import 'example_panel.dart';

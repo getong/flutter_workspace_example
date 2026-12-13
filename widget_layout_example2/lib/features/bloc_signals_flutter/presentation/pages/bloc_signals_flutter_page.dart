@@ -1,6 +1,6 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:bloc_signals_flutter/bloc_signals_flutter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
 import 'package:widget_layout_example2/features/bloc_signals_flutter/data/datasources/in_memory_weather_data_source.dart';
 import 'package:widget_layout_example2/features/bloc_signals_flutter/data/repositories/in_memory_weather_repository.dart';

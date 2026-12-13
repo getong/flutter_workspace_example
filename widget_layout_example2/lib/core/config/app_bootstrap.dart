@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/semantics.dart';
@@ -17,6 +17,8 @@ import 'package:rive/rive.dart' as rive;
 import 'package:widget_layout_example2/core/rust/frb_generated.dart';
 import 'package:widget_layout_example2/core/config/router/app_router.dart';
 import 'package:widget_layout_example2/core/support/auto_route_demo_support.dart';
+import 'package:widget_layout_example2/core/support/legacy_ui_compatibility.dart'
+    show LegacyUiCompatibility;
 import 'package:widget_layout_example2/features/auth/auth.dart';
 import 'package:widget_layout_example2/features/flutter_background_service/flutter_background_service.dart';
 import 'package:widget_layout_example2/features/home_widget/home_widget.dart';
@@ -112,12 +114,14 @@ class MyApp extends StatelessWidget {
         localizationsDelegates:
             fluent.FluentLocalizations.localizationsDelegates,
         supportedLocales: fluent.FluentLocalizations.supportedLocales,
+        builder: (BuildContext context, Widget? child) {
+          return LegacyUiCompatibility(
+            extensions: const [FlashToastTheme(), FlashBarTheme()],
+            child: child ?? const SizedBox.shrink(),
+          );
+        },
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
-          extensions: const <ThemeExtension<dynamic>>[
-            FlashToastTheme(),
-            FlashBarTheme(),
-          ],
         ),
         routerConfig: _appRouter.config(
           includePrefixMatches: true,

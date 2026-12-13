@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:widget_layout_example2/features/bloc_signals_flutter/domain/entities/weather.dart';
 import 'package:widget_layout_example2/features/bloc_signals_flutter/domain/repositories/weather_repository.dart';

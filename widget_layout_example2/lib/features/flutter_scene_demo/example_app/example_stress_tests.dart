@@ -6,7 +6,7 @@
 import 'dart:async';
 import 'dart:math';
 
-import 'package:flutter/material.dart' hide Animation;
+import 'package:material_ui/material_ui.dart' hide Animation;
 import 'package:flutter_scene/scene.dart' hide Material;
 import 'package:vector_math/vector_math.dart' as vm;
 

@@ -1,5 +1,5 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
 import 'package:widget_layout_example2/features/flutter_rust_bridge_ethereum/data/repositories/frb_ethereum_bridge_repository.dart';
 import 'package:widget_layout_example2/features/flutter_rust_bridge_ethereum/domain/entities/ethereum_demo_snapshot.dart';

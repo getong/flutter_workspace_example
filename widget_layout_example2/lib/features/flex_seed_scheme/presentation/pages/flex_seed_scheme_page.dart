@@ -4,18 +4,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
 
 @RoutePage(name: RouteName.flexSeedScheme)
-class FlexSeedSchemePage extends StatefulWidget implements AutoRouteWrapper {
+class FlexSeedSchemePage extends StatefulWidget {
   const FlexSeedSchemePage({super.key});
-
-  @override
-  Widget wrappedRoute(BuildContext context) {
-    // Standalone Material UI needs its own localizations and messenger.
-    return Localizations.override(
-      context: context,
-      delegates: const [DefaultMaterialLocalizations.delegate],
-      child: ScaffoldMessenger(child: this),
-    );
-  }
 
   @override
   State<FlexSeedSchemePage> createState() => _FlexSeedSchemePageState();

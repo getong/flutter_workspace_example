@@ -1,5 +1,5 @@
 import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:auto_route/auto_route.dart';
 import 'package:widget_layout_example2/core/config/router/app_navigation.dart';
 import 'package:widget_layout_example2/features/fl_chart/presentation/widgets/bar_chart_widget.dart';
@@ -32,7 +32,7 @@ const List<FlSpot> _lineSpots = <FlSpot>[
 
 const String _barChartSource = r'''
 import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:flutter_chart_demo/data/price_point.dart';
 
@@ -118,7 +118,7 @@ class _BarChartWidgetState extends State<BarChartWidget> {
 
 const String _lineChartSource = r'''
 import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:flutter_chart_demo/data/price_point.dart';
 
@@ -152,7 +152,7 @@ class LineChartWidget extends StatelessWidget {
 
 const String _pieChartSource = r'''
 import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_chart_demo/data/sector.dart';
 
 class PieChartWidget extends StatelessWidget {
@@ -215,7 +215,7 @@ List<PricePoint> get pricePoints {
 const String _sectorSource = r'''
 import 'dart:math';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Sector {
   final Color color;
