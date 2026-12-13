@@ -159,7 +159,7 @@ dependencies:
   material_color_utilities: ^0.13.0
   material_symbols_icons: ^4.2960.0
   material_ui: ^1.13.0
-  mobile_scanner: ^7.5.0
+  mobile_scanner: ^7.5.1
   multi_split_view: ^3.6.2
   native_device_orientation: ^2.1.3
   onboarding_overlay: ^3.2.3
