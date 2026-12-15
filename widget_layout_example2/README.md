@@ -26,6 +26,10 @@ import 'package:cupertino_ui/cupertino_ui.dart';
 
 官方兼容桥是临时迁移 API。上述依赖完成迁移后，应移除对应适配和兼容层。
 
+`material_ui` 暂时固定为 `1.13.0`。`1.14.0` 新增的 `LoadingIndicator`
+与 `syncfusion_flutter_charts 35.2.17` 内部同名组件发生导入冲突，导致
+`puro flutter run -d macos` 编译失败。待图表库修复导入后再解除版本固定。
+
 ## Toggle controls
 
 `toggle_switch` is retired from this project. Use the existing

@@ -101,7 +101,7 @@ dependencies:
   flutter_image_compress: ^2.5.1
   flutter_launcher_icons: ^0.14.4
   flutter_link_previewer: ^4.2.1
-  flutter_local_notifications: ^23.0.3
+  flutter_local_notifications: ^23.2.0
   flutter_markdown_plus: ^1.1.0
   flutter_riverpod: ^3.5.0
   flutter_rust_bridge: ^2.13.0
@@ -117,7 +117,7 @@ dependencies:
   flutter_timezone: ^5.1.1
   flutter_tts: ^4.2.5
   flutter_video_caching: ^1.1.6
-  flutter_webrtc: ^1.7.0
+  flutter_webrtc: ^1.8.0
   flutter_zoom_drawer: ^3.2.0
   fluttertoast: ^10.0.3
   font_awesome_flutter: ^11.0.0
@@ -126,13 +126,13 @@ dependencies:
   freezed: ^4.0.3
   freezed_annotation: ^3.1.0
   fvp: ^0.40.0
-  gal: ^3.0.1
+  gal: ^3.0.2
   genui: ^0.10.4
   get_it: ^9.3.0
   google_fonts: ^9.0.0
   graphql_flutter: ^5.3.0
   grpc: ^5.2.1
-  home_widget: ^0.10.0
+  home_widget: ^0.11.0
   hooks: ^2.2.0
   http: ^1.7.0
   hugeicons: ^4.5.0
@@ -158,7 +158,7 @@ dependencies:
   marionette_flutter: ^1.0.0
   material_color_utilities: ^0.13.0
   material_symbols_icons: ^4.2960.0
-  material_ui: ^1.13.0
+  material_ui: 1.13.0
   mobile_scanner: ^7.5.1
   multi_split_view: ^3.6.2
   native_device_orientation: ^2.1.3
@@ -170,7 +170,7 @@ dependencies:
   percent_indicator: ^4.2.5
   permission_handler: ^13.1.1
   photo_view: ^0.15.0
-  pigeon: ^30.0.4
+  pigeon: ^30.0.5
   pinput: ^7.0.0
   pretty_dio_logger: ^1.4.0
   protobuf: ^6.1.0
@@ -224,7 +224,7 @@ dev_dependencies:
   json_serializable: ^6.15.2
   leak_tracker_flutter_testing: ^3.0.10
   mockito: ^5.9.0
-  retrofit_generator: ^10.3.3
+  retrofit_generator: ^10.3.4
 
 dependency_overrides:
   # 1.0.4 generates JNI 1.1 bindings, but sentry_flutter currently requires JNI <1.1.
