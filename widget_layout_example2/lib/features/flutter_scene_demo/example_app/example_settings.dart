@@ -142,7 +142,12 @@ class ExampleSettings {
       scene.antiAliasingMode = antiAliasingMode;
     }
     scene.renderScale = renderScale;
-    scene.filterQuality = filterQuality;
+    scene.filterQuality = switch (filterQuality) {
+      FilterQuality.none => SamplingQuality.none,
+      FilterQuality.low => SamplingQuality.low,
+      FilterQuality.medium => SamplingQuality.medium,
+      FilterQuality.high => SamplingQuality.high,
+    };
 
     final grading = scene.postProcess.colorGrading;
     grading.enabled = colorGrading.enabled;

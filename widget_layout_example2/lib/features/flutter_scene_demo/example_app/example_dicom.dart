@@ -11,16 +11,11 @@
 // de-faced T1 head MRI, public domain under the PDDL). See dicom_loader.dart
 // for provenance and the fallback source.
 
-// In-repo dev apps may reach into lib/src; waive the lint so we can create the
-// r32Float atlas texture directly through the GPU shim.
-// ignore_for_file: implementation_imports
-
 import 'dart:math' as math;
 
 import 'package:flutter/gestures.dart';
 import 'package:material_ui/material_ui.dart' hide Material;
 import 'package:flutter_scene/scene.dart';
-import 'package:flutter_scene/src/gpu/gpu.dart' as gpu;
 import 'package:vector_math/vector_math.dart' as vm;
 
 import 'dicom/dicom_loader.dart';
@@ -98,13 +93,12 @@ class _ExampleDicomState extends State<ExampleDicom> {
       if (mounted) setState(() => _status = 'Uploading to GPU...');
 
       // Upload the normalized scalar volume as a single-channel float atlas.
-      final texture = gpu.gpuContext.createTexture(
-        gpu.StorageMode.hostVisible,
+      final texture = Texture2D.fromData(
+        atlas.data,
         atlas.atlasWidth,
         atlas.atlasHeight,
-        format: gpu.PixelFormat.r32Float,
+        format: DataTextureFormat.r32Float,
       );
-      texture.overwrite(atlas.data.buffer.asByteData());
 
       // Non-uniform scale gives the volume its correct physical aspect while
       // the cube geometry stays a unit cube (so [0,1] texture space maps
@@ -137,15 +131,7 @@ class _ExampleDicomState extends State<ExampleDicom> {
       _volumeNode.mesh = mesh;
 
       material.parameters
-        ..setTexture(
-          'volume',
-          texture,
-          sampler: gpu.SamplerOptions(
-            minFilter: gpu.MinMagFilter.nearest,
-            magFilter: gpu.MinMagFilter.nearest,
-            mipFilter: gpu.MipFilter.nearest,
-          ),
-        )
+        ..setTextureSource('volume', texture)
         ..setVec2(
           'atlas_grid',
           vm.Vector2(atlas.cols.toDouble(), atlas.rows.toDouble()),

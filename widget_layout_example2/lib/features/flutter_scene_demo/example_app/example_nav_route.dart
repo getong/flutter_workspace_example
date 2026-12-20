@@ -515,7 +515,7 @@ class _NavRouteFrame {
 
     // The camera-facing marking lines are rebuilt for the current view.
     for (final marking in markings) {
-      marking.updateForCamera(camera, size);
+      marking.updateForCamera(camera, Size2D(size.width, size.height));
     }
 
     // The route line: a thick blue ribbon along the lane ahead of the

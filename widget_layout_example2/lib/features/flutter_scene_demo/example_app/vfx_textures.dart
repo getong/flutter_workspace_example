@@ -1,14 +1,13 @@
 // Procedurally baked sprite textures shared by the particle examples
 // (campfire and explosions): flame and fireball flipbooks, an eroding smoke
 // flipbook, and a soft dot, all generated from fbm noise at load time.
-// ignore_for_file: implementation_imports
 
 import 'dart:async';
 import 'dart:math';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
-import 'package:flutter_scene/src/noise/fast_noise_lite.dart';
+import 'package:flutter_scene/noise.dart';
 
 double vfxSmoothstep(double a, double b, double x) {
   final t = ((x - a) / (b - a)).clamp(0.0, 1.0);

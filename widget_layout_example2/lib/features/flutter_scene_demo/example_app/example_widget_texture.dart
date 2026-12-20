@@ -118,14 +118,24 @@ class _ExampleWidgetTextureState extends State<ExampleWidgetTexture> {
   bool _overWidget(Offset position, Size viewSize) {
     final camera = _camera;
     if (camera == null || viewSize.isEmpty) return false;
-    final hit = scene.raycast(camera.screenPointToRay(position, viewSize));
+    final hit = scene.raycast(
+      camera.screenPointToRay(
+        vm.Vector2(position.dx, position.dy),
+        Size2D(viewSize.width, viewSize.height),
+      ),
+    );
     return hit?.node.getComponent<WidgetComponent>() != null;
   }
 
   void _updateWidgetInputDebug(Offset position, Size viewSize) {
     final camera = _camera;
     if (camera == null || viewSize.isEmpty) return;
-    final hit = scene.raycast(camera.screenPointToRay(position, viewSize));
+    final hit = scene.raycast(
+      camera.screenPointToRay(
+        vm.Vector2(position.dx, position.dy),
+        Size2D(viewSize.width, viewSize.height),
+      ),
+    );
     final label = hit == null
         ? 'no hit'
         : '${hit.node.name.isEmpty ? '(unnamed)' : hit.node.name}  '

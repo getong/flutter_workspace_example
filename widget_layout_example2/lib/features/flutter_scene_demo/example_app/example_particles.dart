@@ -1,5 +1,3 @@
-// Particle emitter demo. Reaches two internal helpers (the icosphere builder
-// and the noise field) directly.
 // ignore_for_file: implementation_imports
 
 import 'dart:async';
@@ -8,10 +6,9 @@ import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter_scene/noise.dart';
 import 'package:flutter_scene/scene.dart';
-import 'package:flutter_scene/src/geometry/primitives.dart'
-    show buildIcosphereArrays;
-import 'package:flutter_scene/src/noise/fast_noise_lite.dart';
+import 'package:scene3d/src/geometry/primitives.dart' show buildIcosphereArrays;
 import 'package:vector_math/vector_math.dart' as vm;
 
 import 'example_overlay.dart';
