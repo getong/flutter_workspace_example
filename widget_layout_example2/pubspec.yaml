@@ -51,13 +51,13 @@ dependencies:
   binarize: ^2.0.0
   binary_serializable: ^0.4.1
   bloc: ^9.2.3
-  bloc_signals_flutter: ^1.6.3
+  bloc_signals_flutter: ^1.7.0
   built_collection: ^5.1.2
   built_value: ^8.13.1
   cached_network_image_ce: ^4.14.0
   characters: ^1.4.1
   chat_bubbles: ^1.10.1
-  chopper: ^8.7.1
+  chopper: ^8.7.2
   clipboard: ^3.0.14
   cookie_jar: ^4.0.9
   crypto: ^3.0.8
