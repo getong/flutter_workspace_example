@@ -176,8 +176,8 @@ dependencies:
   protobuf: ^6.1.0
   random_avatar: ^0.0.8
   retrofit: ^4.10.0
-  rive: ^0.14.11
-  rive_native: ^0.1.11
+  rive: ^0.15.0
+  rive_native: ^0.2.0
   scene3d: ^0.25.0
   sensors_plus: ^7.1.1
   shadcn_ui: ^0.61.2

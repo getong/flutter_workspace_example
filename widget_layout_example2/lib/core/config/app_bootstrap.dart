@@ -91,9 +91,16 @@ Future<void> _initializeHydratedStorage() async {
 
 Future<void> _initializeRiveNative() async {
   try {
-    final bool initialized = await rive.RiveNative.init();
-    if (!initialized) {
-      debugPrint('RiveNative.init() returned false.');
+    final rive.RiveNativeInit initialization = await rive.RiveNative.init();
+    switch (initialization) {
+      case rive.RiveNativeReady():
+        break;
+      case rive.RiveRendererUnavailable(:final reason):
+        debugPrint(
+          'Rive renderer unavailable ($reason); using the Flutter renderer.',
+        );
+      case rive.RiveNativeInitFailed(:final message, :final error):
+        debugPrint('Failed to initialize RiveNative: $message ($error)');
     }
   } catch (error) {
     debugPrint('Failed to initialize RiveNative: $error');
