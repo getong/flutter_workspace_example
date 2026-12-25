@@ -107,6 +107,7 @@ import 'package:widget_layout_example2/features/flutter_bloc/presentation/pages/
 import 'package:widget_layout_example2/features/flutter_bloc_event_bus/presentation/pages/flutter_bloc_event_bus_page.dart';
 import 'package:widget_layout_example2/features/flutter_ai_ui_kit/presentation/pages/flutter_ai_ui_kit_page.dart';
 import 'package:widget_layout_example2/features/flutter_card_swiper/presentation/pages/flutter_card_swiper_page.dart';
+import 'package:widget_layout_example2/features/swipe_to_confirm/presentation/pages/swipe_to_confirm_page.dart';
 import 'package:widget_layout_example2/features/flutter_chat_ui/presentation/pages/flutter_chat_ui_page.dart';
 import 'package:widget_layout_example2/features/flutter_custom_tabs/presentation/pages/flutter_custom_tabs_page.dart';
 import 'package:widget_layout_example2/features/flutter_debounce_throttle/presentation/pages/flutter_debounce_throttle_page.dart';
@@ -763,6 +764,10 @@ class AppRouter extends RootStackRouter {
     AutoRoute(
       page: FlutterCardSwiperRoute.page,
       path: AppRoute.flutterCardSwiper.path,
+    ),
+    AutoRoute(
+      page: SwipeToConfirmRoute.page,
+      path: AppRoute.swipeToConfirm.path,
     ),
     AutoRoute(
       page: FlutterCustomTabsRoute.page,

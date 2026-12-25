@@ -336,6 +336,10 @@ final List<_ModuleLink> _contentModules = <_ModuleLink>[
     routePath: AppRoute.flutterCardSwiper.path,
   ),
   _ModuleLink(
+    label: 'swipe_to_confirm Module',
+    routePath: AppRoute.swipeToConfirm.path,
+  ),
+  _ModuleLink(
     label: 'flutter_custom_tabs Module',
     routePath: AppRoute.flutterCustomTabs.path,
   ),

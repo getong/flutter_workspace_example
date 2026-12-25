@@ -169,6 +169,7 @@ abstract final class RouteName {
   static const flutterBlocEventBus = 'FlutterBlocEventBusRoute';
   static const flutterRiverpod = 'FlutterRiverpodRoute';
   static const flutterCardSwiper = 'FlutterCardSwiperRoute';
+  static const swipeToConfirm = 'SwipeToConfirmRoute';
   static const flutterCustomTabs = 'FlutterCustomTabsRoute';
   static const flutterDebounceThrottle = 'FlutterDebounceThrottleRoute';
   static const flutterDotenv = 'FlutterDotenvRoute';
@@ -572,6 +573,7 @@ enum AppRoute {
   ),
   flutterRiverpod('/flutter-riverpod-page', RouteName.flutterRiverpod),
   flutterCardSwiper('/flutter-card-swiper-page', RouteName.flutterCardSwiper),
+  swipeToConfirm('/swipe-to-confirm-page', RouteName.swipeToConfirm),
   flutterCustomTabs('/flutter-custom-tabs-page', RouteName.flutterCustomTabs),
   flutterDebounceThrottle(
     '/flutter-debounce-throttle-page',

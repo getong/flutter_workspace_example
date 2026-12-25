@@ -4946,6 +4946,22 @@ class SuperClipboardRoute extends PageRouteInfo<void> {
 }
 
 /// generated route for
+/// [SwipeToConfirmPage]
+class SwipeToConfirmRoute extends PageRouteInfo<void> {
+  const SwipeToConfirmRoute({List<PageRouteInfo>? children})
+    : super(SwipeToConfirmRoute.name, initialChildren: children);
+
+  static const String name = 'SwipeToConfirmRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const SwipeToConfirmPage();
+    },
+  );
+}
+
+/// generated route for
 /// [SwitchExamplePage]
 class SwitchExampleRoute extends PageRouteInfo<void> {
   const SwitchExampleRoute({List<PageRouteInfo>? children})
